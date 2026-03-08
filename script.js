@@ -6,7 +6,6 @@ const mainsection = document.querySelector(".main-section");
 
 icon.addEventListener('click', () => {
     if (search.style.display === "none") {
-
         search.style.display = "block";
         search.focus();
     } else {
@@ -18,7 +17,7 @@ mainsection.addEventListener('click', () => {
     search.style.display = "none";
 })
 menu.addEventListener('click', () => {
-    if (mainnav.style.display = "none") {
+    if (mainnav.style.display === "none") {
         mainnav.style.display = "block";
     } else {
         mainnav.style.display = "none";
