@@ -1,9 +1,9 @@
-# Prime Video Clone 🎬
+# Prime Video Clone 
 
 A responsive **Prime Video UI Clone** built using HTML, CSS, and JavaScript.
 This project replicates the basic interface of Amazon Prime Video including navigation, search toggle, and movie sections.
 
-## 🚀 Features
+## Features
 
 * Responsive Navbar
 * Search icon toggle
@@ -11,20 +11,11 @@ This project replicates the basic interface of Amazon Prime Video including navi
 * Simple menu toggle for mobile
 * Clean UI inspired by Prime Video
 
-## 🛠 Technologies Used
+## Technologies Used
 
 * HTML5
 * CSS3
-* JavaScript (Vanilla JS)
-
-## 📂 Project Structure
-
-primevideo-clone
-│
-├── index.html
-├── style.css
-├── script.js
-└── images/
+* JavaScript 
 
 ## ▶️ How to Run
 
@@ -32,11 +23,6 @@ primevideo-clone
 2. Open the folder
 3. Run **index.html** in your browser
 
-## 📌 Future Improvements
-
-* Add movie API
-* Add video player
-* Add user authentication
 
 ## 👨‍💻 Author
 
