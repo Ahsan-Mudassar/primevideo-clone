@@ -17,13 +17,13 @@ This project replicates the basic interface of Amazon Prime Video including navi
 * CSS3
 * JavaScript 
 
-## ▶️ How to Run
+## How to Run
 
 1. Download or clone the repository
 2. Open the folder
 3. Run **index.html** in your browser
 
 
-## 👨‍💻 Author
+## Author
 
 Ahsan Mudassar
